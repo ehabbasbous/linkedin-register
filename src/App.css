@@ -1,0 +1,147 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #f3f2ef;
+}
+
+.HomePage {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.App {
+  margin-top: 20px;
+}
+
+.form-card {
+  background: #ffffff;
+  width: 400px;
+  margin: 20px auto;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.form-card h2 {
+  color: #0a66c2;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.form-card label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.form-card button {
+  width: 100%;
+  padding: 12px;
+  background: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-card button:hover {
+  background: #004182;
+}
+
+.error {
+  color: red;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.members-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.member-card {
+  background: #fff;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.member-card h3 {
+  margin-bottom: 5px;
+}
+
+.member-card a {
+  background: #0a66c2;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.member-card a:hover {
+  background: #004182;
+}
+
+.profile-container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container h2 {
+  color: #0a66c2;
+  margin-bottom: 15px;
+}
+
+.profile-container p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.top-links {
+  margin-bottom: 20px;
+}
+
+.top-links a {
+  margin-right: 15px;
+  color: #0a66c2;
+}
+
+.logout-btn button {
+  background: #c62828 !important;
+}
+
+.logout-btn button:hover {
+  background: #8e0000 !important;
+}
